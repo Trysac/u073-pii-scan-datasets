@@ -1,7 +1,6 @@
 # pii-scan-datasets
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-pii-scan-datasets)](https://pypi.org/project/trysac-pii-scan-datasets/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-pii-scan-datasets)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u073-pii-scan-datasets/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u073-pii-scan-datasets/actions/workflows/ci.yml)
 
 Detect columns holding personal data in CSV, TSV and JSONL datasets with checksum-validated detectors and header hints, never printing cell values
@@ -12,10 +11,12 @@ Data shared with vendors or loaded into analytics tools often carries emails, ph
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-pii-scan-datasets
+pip install "git+https://github.com/Trysac/u073-pii-scan-datasets"
 # or
-uv add trysac-pii-scan-datasets
+uv add "git+https://github.com/Trysac/u073-pii-scan-datasets"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
